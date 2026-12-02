@@ -39,3 +39,8 @@ while len(l2) > 0:
 
 print(moves)
 print(order)
+
+# ALSO part 2 but INFINITELY more optimal
+# Holy moly man
+# This is so crazy
+print(6 * len(l) - 5)
