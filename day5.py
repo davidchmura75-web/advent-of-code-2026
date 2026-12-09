@@ -53,3 +53,9 @@ print(sum(nums))
 # I kinda stupid
 
 
+# I REALLY want to brute force ts
+
+# but like that is kinda stupid
+
+
+
