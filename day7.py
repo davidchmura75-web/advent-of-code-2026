@@ -56,8 +56,13 @@ def find_location(target, instructions):
 print(find_location("SHOVEL", instructs))
 # ^ part 1 ^
 
-print(find_location("X", instructs))
+# fml fml fml fml fml fml
+new_instructs = []
+# maybe make all forms of the instructions and do duplicate handling??
+
+# keep list of all the past targets and if one shows up twice, cut off the branch??? like if there are 2 A's
 
 
+# print(find_location("X", instructs))
 
 
