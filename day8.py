@@ -1,5 +1,8 @@
+import math
+
+
 contents = ""
-with open("day8.txt") as f:
+with open("day8_sample.txt") as f:
     contents = f.read()
 
 
@@ -21,7 +24,40 @@ while len(s) < (start + end + 67):
 
 print(s[start-1:start+end-1])
 
+start += 100000000000000
 
-# this dumbass really tried adding on one superjillion and calling it a day
+
+# this dumbass really tried adding on one superjillion and calling it a day - AND HE DID THAT SHIT
+
+# AND HE DID THAT SHIT
+
+# HES THE GOAT DONT EVER DISS MY MANS AGAIN
+def char_at(pos, seed):
+    s = len(seed)
+    p = pos
 
 
+    if pos < s:
+        return seed[pos-1]
+    
+
+    n = (-1/2.0) + ((1 - 8*s + 8*p)**0.5)/2
+
+    h_n = math.ceil(n)
+    end = 0.5 * (h_n**2) + 0.5*h_n + s 
+    j = end - pos
+    next_pos = int(h_n+j)
+
+    # print("------")
+    # print(pos)
+    # print(h_n)
+    # print(j)
+    # print(next_pos)
+
+    return char_at(next_pos, seed)
+
+password = ""
+for i in range(start-1, start+end-1):
+    password += char_at(i+1, seed)
+print(password)
+# abcdeacbedccaedebcaecdebcaaccdebcdeaccdebbedeaccdeacbedeaccdceacbedeacc
